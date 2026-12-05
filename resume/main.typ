@@ -40,7 +40,7 @@
 )
 
 #align(center)[#title()]
-#h(1fr) #link("mailto:ksashwin24@gmail.com") #h(2fr) #link("tel:6385733055") #h(1fr)
+#h(1fr) 📩 #link("mailto:ksashwin24@gmail.com") #h(2fr) 📲 #link("tel:6385733055") #h(1fr)
 == Objective
 Enthusiastic and detail-oriented customer service representative with strong communication and problem solving skills
 
